@@ -18,7 +18,7 @@ void fadeTowards(int target) {
     }
   }
   setLed(target);
-  delay(15);
+  delay(20);
 }
 
 // TODO Task 7 (Developer C): add blinkLed() below this line
